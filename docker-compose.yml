@@ -2,15 +2,15 @@ volumes:
   etc_wireguard:
 
 services:
-  wg-easy:
+  ee-w:
     #environment:
     #  Optional:
     #  - PORT=51821
     #  - HOST=0.0.0.0
     #  - INSECURE=false
 
-    image: ghcr.io/wg-easy/wg-easy:15
-    container_name: wg-easy
+    image: ee_w:latest
+    container_name: ee-w
     networks:
       wg:
         ipv4_address: 10.42.42.42
